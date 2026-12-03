@@ -56,27 +56,20 @@ export default function Hero({ profile, onDownloadCV }) {
       className="relative overflow-hidden border-b border-slate-200 bg-gradient-to-br from-white via-sky-50/70 to-blue-100/50 pt-5 pb-10 md:pt-7 md:pb-12 lg:pt-8 lg:pb-14"
     >
       <div className="relative mx-auto max-w-7xl px-5 lg:px-8">
-        {/* True-HD Vector + High-Res Portrait Custom Pharmacist Banner */}
+        {/* True-HD Vector + Clean Studio Portrait Custom Pharmacist Banner */}
         <div className="animate-fade-up overflow-hidden rounded-2xl border border-blue-200/80 bg-white p-1.5 shadow-lg sm:p-2">
-          <div className="relative overflow-hidden rounded-xl bg-gradient-to-r from-[#EBF4FF] via-[#0B3B75] to-[#041E42] min-h-[260px] sm:min-h-[320px] lg:min-h-[380px] flex flex-col md:flex-row items-stretch">
-            {/* Soft pharmacy background texture on left */}
+          <div className="relative overflow-hidden rounded-xl bg-gradient-to-r from-[#EFF6FF] via-[#0B3B75] to-[#041E42] min-h-[260px] sm:min-h-[320px] lg:min-h-[380px] flex flex-col md:flex-row items-stretch">
+            {/* Soft capsule bokeh texture on far right only */}
             <div
               aria-hidden="true"
-              className="pointer-events-none absolute inset-y-0 left-0 w-full md:w-[54%] bg-cover bg-center opacity-35 blur-[1.5px]"
-              style={{ backgroundImage: `url(${profile.photoPath})` }}
-            />
-
-            {/* Soft capsule bokeh texture on far right from original banner */}
-            <div
-              aria-hidden="true"
-              className="pointer-events-none absolute inset-y-0 right-0 w-full md:w-[60%] bg-cover bg-right opacity-30 mix-blend-screen"
+              className="pointer-events-none absolute inset-y-0 right-0 w-full md:w-[55%] bg-cover bg-right opacity-25 mix-blend-screen"
               style={{ backgroundImage: `url(${profile.bannerPath})` }}
             />
 
-            {/* Smooth editorial gradient blend */}
+            {/* Smooth editorial gradient blend (no pharmacy background) */}
             <div
               aria-hidden="true"
-              className="pointer-events-none absolute inset-0 bg-gradient-to-b md:bg-gradient-to-r from-sky-50/85 via-[#0B3A75]/80 to-[#041E42]/95"
+              className="pointer-events-none absolute inset-0 bg-gradient-to-b md:bg-gradient-to-r from-[#EFF6FF] via-[#0D4385]/85 to-[#041E42]/95"
             />
 
             {/* Top-left decorative corner wave */}
@@ -123,12 +116,12 @@ export default function Hero({ profile, onDownloadCV }) {
                 </p>
               </div>
 
-              {/* Crisp Portrait Frame using original 682x1024 photo */}
-              <div className="relative mx-auto md:mx-0 h-60 w-48 sm:h-72 sm:w-56 lg:h-[360px] lg:w-[270px] shrink-0 overflow-hidden rounded-t-2xl shadow-2xl ring-1 ring-white/40 bg-sky-100">
+              {/* Clean Studio Portrait without pharmacy background */}
+              <div className="relative mx-auto md:mx-0 h-64 w-52 sm:h-76 sm:w-60 lg:h-[368px] lg:w-[280px] shrink-0 overflow-hidden rounded-t-2xl shadow-2xl ring-1 ring-white/30">
                 <img
-                  src={profile.photoPath}
+                  src={profile.heroPortraitPath}
                   alt={`${profile.name}, ${profile.credentials}`}
-                  className="h-full w-full object-cover object-[50%_62%] origin-[50%_68%] scale-[1.32]"
+                  className="h-full w-full object-cover object-top"
                 />
               </div>
             </div>

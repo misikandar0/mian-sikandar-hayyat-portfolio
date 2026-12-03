@@ -12,6 +12,7 @@ export const portfolioData = {
     linkedin: "https://www.linkedin.com/in/mian-sikandar-hayyat/",
     email: "miansikandarhayyat000@gmail.com",
     photoPath: "/profile-photo.jpg",
+    heroPortraitPath: "/profile-nobg.jpg",
     bannerPath: "/hero-banner.jpg",
     areasOfInterest: [
       "Clinical Pharmacy",
