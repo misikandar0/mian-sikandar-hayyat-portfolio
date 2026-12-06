@@ -116,12 +116,12 @@ export default function Hero({ profile, onDownloadCV }) {
                 </p>
               </div>
 
-              {/* Clean Studio Portrait without pharmacy background */}
-              <div className="relative mx-auto md:mx-0 h-64 w-52 sm:h-76 sm:w-60 lg:h-[368px] lg:w-[280px] shrink-0 overflow-hidden rounded-t-2xl shadow-2xl ring-1 ring-white/30">
+              {/* Transparent Studio Cutout — zero box or border */}
+              <div className="relative mx-auto md:mx-0 flex items-end justify-center h-64 w-56 sm:h-80 sm:w-64 lg:h-[375px] lg:w-[300px] shrink-0">
                 <img
                   src={profile.heroPortraitPath}
                   alt={`${profile.name}, ${profile.credentials}`}
-                  className="h-full w-full object-cover object-top"
+                  className="h-full w-full object-contain object-bottom drop-shadow-[0_14px_26px_rgba(4,30,66,0.38)]"
                 />
               </div>
             </div>
